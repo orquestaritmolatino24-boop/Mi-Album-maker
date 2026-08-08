@@ -1,0 +1,6 @@
+{
+  "name": "Mi Álbum",
+  "description": "Gestor completo y control de álbumes de figuritas, cromos y láminas con guardado local, estadísticas e importación/exportación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
