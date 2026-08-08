@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/mi-album-maker/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
